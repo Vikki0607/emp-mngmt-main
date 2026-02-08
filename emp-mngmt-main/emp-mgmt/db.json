@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "name": "Sanjana ",
+      "employeeId": "321",
+      "department": "Computer science",
+      "designation": "Engineer",
+      "salary": 80000,
+      "joiningDate": "2026-02-27",
+      "id": 1
+    },
+    {
+      "name": "Vasuda",
+      "employeeId": "543",
+      "department": "Computer Science",
+      "designation": "Engineer",
+      "salary": 80000,
+      "joiningDate": "2026-02-22",
+      "id": 2
+    }
+  ]
+}
